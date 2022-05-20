@@ -8,3 +8,35 @@ A ramp or inclined plane is an example of one of the six types of simple machine
 |-----|------------|---------------------|---------------------|--------------------------------|
 |1|
 
+
+
+
+
+
+## Tiny sorter.
+Getting started with physical computing and machine learning can be pretty intimidating. But it doesn’t have to be! Meet Tiny Sorter, a DIY experiment that teaches you how to build a sorter by connecting Arduino and Teachable Machine. 
+
+It’s a little machine that you can easily make with a piece of paper — just cut, fold, assemble the motor and put in right on top of your laptop’s webcam. Then use Teachable Machine to create a machine learning model (no coding required) to sort little objects – cereal, candy, paper clips, whatever you’ve got laying around. And just like that you have your own machine learning sorter. 
+
+It’s a super simple and fun project for just about everyone - students, coders, non-coders, even if this is your first time using arduino. Build your own Tiny Sorter and get a feeling for what machine learning and physical computing is all about.
+
+##BUILT WITH:
+[tensorflow.js](https://experiments.withgoogle.com/experiments?tag=tensorflow.js), [Teachable Machine](https://experiments.withgoogle.com/experiments?tag=Teachable+Machine), [Arduino](https://experiments.withgoogle.com/experiments?tag=Arduino), [Javascript](https://experiments.withgoogle.com/experiments?tag=Javascript)
+##A.
+ Get the parts.
+⦁	Printer 
+⦁	8.5" x 11" paper (preferably cardstock)
+⦁	Tape
+⦁	Scissors
+⦁	Ruler
+⦁	Googley Eyes (MANDATORY)
+⦁	Arduino Leonardo
+⦁	Micro Servo (SG90)
+⦁	Jumper Wires (Male to Male)
+⦁	Next step get the Arduino setup.
+⦁	Then hook up the p5 sketch.
+⦁	Train the system to differentiate according to the colour of the marble.
+⦁	Then connect the marble run machine to this tiny sorter.
+![photo_2022-05-18_16-11-03](https://user-images.githubusercontent.com/104923736/169587283-04737fc0-ee2a-45a9-9563-b33395890397.jpg)
+
+![photo_2022-05-18_16-10-55](https://user-images.githubusercontent.com/104923736/169587301-3fc56a93-43a1-4c6b-a22d-0b74c7ac3a2e.jpg)

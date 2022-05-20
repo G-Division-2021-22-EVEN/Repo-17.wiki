@@ -23,22 +23,51 @@ It’s a super simple and fun project for just about everyone - students, coders
 ### BUILT WITH:
 [tensorflow.js](https://experiments.withgoogle.com/experiments?tag=tensorflow.js), [Teachable Machine](https://experiments.withgoogle.com/experiments?tag=Teachable+Machine), [Arduino](https://experiments.withgoogle.com/experiments?tag=Arduino), [Javascript](https://experiments.withgoogle.com/experiments?tag=Javascript)
 
-## A.
+### A.
 
- Get the parts.
+** Get the parts.**
+
 ⦁	Printer 
+
 ⦁	8.5" x 11" paper (preferably cardstock)
+
 ⦁	Tape
+
 ⦁	Scissors
+
 ⦁	Ruler
+
 ⦁	Googley Eyes (MANDATORY)
+
 ⦁	Arduino Leonardo
+
 ⦁	Micro Servo (SG90)
+
 ⦁	Jumper Wires (Male to Male)
+
 ⦁	Next step get the Arduino setup.
+
 ⦁	Then hook up the p5 sketch.
-⦁	Train the system to differentiate according to the colour of the marble.
+
+⦁	Train the system to differentiate according to the color of the marble.
+
 ⦁	Then connect the marble run machine to this tiny sorter.
+
+
 ![photo_2022-05-18_16-11-03](https://user-images.githubusercontent.com/104923736/169587283-04737fc0-ee2a-45a9-9563-b33395890397.jpg)
 
+
 ![photo_2022-05-18_16-10-55](https://user-images.githubusercontent.com/104923736/169587301-3fc56a93-43a1-4c6b-a22d-0b74c7ac3a2e.jpg)
+
+#### Arduino mega.
+
+![61HWKZzJoyL _AC_SL1000_](https://user-images.githubusercontent.com/104923736/169589013-9d416f6a-6905-4d0f-b91e-52def2b257bf.jpg)
+
+#### Micro servo.
+
+![2307-00](https://user-images.githubusercontent.com/104923736/169589561-cf4c6a50-0eee-4889-91f9-328573de9db1.jpg)
+
+
+
+
+ 

@@ -20,9 +20,11 @@ It’s a little machine that you can easily make with a piece of paper — just 
 
 It’s a super simple and fun project for just about everyone - students, coders, non-coders, even if this is your first time using arduino. Build your own Tiny Sorter and get a feeling for what machine learning and physical computing is all about.
 
-##BUILT WITH:
+## BUILT WITH:
 [tensorflow.js](https://experiments.withgoogle.com/experiments?tag=tensorflow.js), [Teachable Machine](https://experiments.withgoogle.com/experiments?tag=Teachable+Machine), [Arduino](https://experiments.withgoogle.com/experiments?tag=Arduino), [Javascript](https://experiments.withgoogle.com/experiments?tag=Javascript)
-##A.
+
+## A.
+
  Get the parts.
 ⦁	Printer 
 ⦁	8.5" x 11" paper (preferably cardstock)

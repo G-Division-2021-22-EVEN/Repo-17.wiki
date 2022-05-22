@@ -7,7 +7,7 @@ A ramp or inclined plane is an example of one of the six types of simple machine
 |sl.no|project name|electrical components|mechanical components|working principle identification|
 |-----|------------|---------------------|---------------------|--------------------------------|
 |1|marble run machine with tiny sorter|
-|2|u
+|2|marble run machine with disc conveyor
 
 
 

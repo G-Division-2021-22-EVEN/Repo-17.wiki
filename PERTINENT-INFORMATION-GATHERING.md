@@ -47,7 +47,7 @@ https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D
 |sl.no|project name|electrical components|mechanical components| working principle identification|
 |-----|------------|---------------------|---------------------|--------------------------------|
 |1|marble run machine with tiny sorter|arduino,sensor,motor |sorting ramp |sorts marbles according to their color |
-|2|marble run machine with disc conveyor|Dc motor Dc motor speed controller |disc with slots,gears|carries the marble to the top by rotating.|
+|2|marble run machine with disc conveyor|Dc motor, Dc motor speed controller and 9v battery|disc with slots,gears|carries the marble to the top by rotating.|
 |3|marble run machine with robotic conveyor|arduino,sensors,motors|threaded rod,support rods,gears|carries the marble to the top by detecting the marble that has reached the destination.|
 |4|marble run machine with marble position detection|arduino,LED lights,sensors|-|detects whether the marble is still running on the ramp or has reached the endpoint.|
 

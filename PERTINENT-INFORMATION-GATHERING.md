@@ -51,7 +51,7 @@ https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D
 * actuators
 * battery
 
-# Pertinent information gathering
+# IDEAS FOR MODEL.
 |sl.no|project name|electrical components|mechanical components| working principle identification|
 |-----|------------|---------------------|---------------------|--------------------------------|
 |1|marble run machine with tiny sorter| | |sorts marbles according to there colour|
@@ -59,7 +59,7 @@ https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D
 |3|marble run machine with robotic conveyor|
 |4|marble run machine with marble detection|
 
-## IDEAS FOR MODEL.
+## Information on the ideas.
 
 ##  Tiny sorter.
 Getting started with physical computing and machine learning can be pretty intimidating. But it doesn’t have to be! Meet Tiny Sorter, a DIY experiment that teaches you how to build a sorter by connecting Arduino and Teachable Machine. 

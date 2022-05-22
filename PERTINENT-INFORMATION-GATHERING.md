@@ -1,8 +1,26 @@
 # Need statement: Marble Run Machine
 ## Introduction
+## **MARBLE RUN MACHINE**
 A Marble Machine is a creative ball-run contraption, made from familiar materials, designed to send a rolling marble through tubes and funnels, across tracks and bumpers, and into a catch at the end.
 Gravity pulls the marble down the first hill. At the top of the hill, the marble has potential energy (energy that's stored up and ready to be released). As the marble rolls down the hills, the potential energy turns into kinetic energy (energy of motion).
 A ramp or inclined plane is an example of one of the six types of simple machines. A simple machine allows you to use less force to push or pull an object over a greater distance. When using simple machines, we can also look at the potential and kinetic energy of the marble.
+
+![marble https://www.google.com/url?sa=i&url=https%3A%2F%2Frun machine](https://i.pinimg.com/originals/a8/97/6c/a8976c29ed978829352cc397d037f04b.jpg)
+
+### Website for ideas of marble run machine
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DBF70_HLFYn8&psig=AOvVaw080-YM2hpQpEwUM-CAYLT7&ust=1653292588788000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCIij8v_Q8vcCFQAAAAAdAAAAABAD
+
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMyphMV2wPAk&psig=AOvVaw080-YM2hpQpEwUM-CAYLT7&ust=1653292588788000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCIij8v_Q8vcCFQAAAAAdAAAAABAJ
+
+## MATERIALS USED
+* cardboard
+* marbles
+* toothpicks
+* bamboo sticks 
+* dc motor
+* actuators
+* battery
+
 # Pertinent information gathering
 |sl.no|project name|electrical components|mechanical components|working principle identification|
 |-----|------------|---------------------|---------------------|--------------------------------|
@@ -11,10 +29,8 @@ A ramp or inclined plane is an example of one of the six types of simple machine
 |3|marble run machine with robotic conveyor|
 |4|
 
+## IDEAS FOR MODEL.
 
-
-
-## More information
 ##  Tiny sorter.
 Getting started with physical computing and machine learning can be pretty intimidating. But it doesn’t have to be! Meet Tiny Sorter, a DIY experiment that teaches you how to build a sorter by connecting Arduino and Teachable Machine. 
 

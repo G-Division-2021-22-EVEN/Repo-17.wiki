@@ -42,19 +42,11 @@ https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D
 
 https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMyphMV2wPAk&psig=AOvVaw080-YM2hpQpEwUM-CAYLT7&ust=1653292588788000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCIij8v_Q8vcCFQAAAAAdAAAAABAJ
 
-## MATERIALS USED
-* cardboard
-* marbles
-* toothpicks
-* bamboo sticks 
-* dc motor
-* actuators
-* battery
 
 # IDEAS FOR MODEL.
 |sl.no|project name|electrical components|mechanical components| working principle identification|
 |-----|------------|---------------------|---------------------|--------------------------------|
-|1|marble run machine with tiny sorter| | |sorts marbles according to their color |
+|1|marble run machine with tiny sorter|RGB sensor,servo motor |sorting ramp |sorts marbles according to their color |
 |2|marble run machine with disc conveyor|||carries the marble to the top by rotating.|
 |3|marble run machine with robotic conveyor|||carries the marble to the top by detecting the marble that has reached the destination.|
 |4|marble run machine with marble position detection|||detects whether the marble is still running on the ramp or has reached the endpoint.|

@@ -15,15 +15,25 @@ The cove molding can be placed on the pegs and used as tracks to guide the marbl
 Tape helps! Once you get a part of your machine working the way you want add a bit of tape to keep the parts secure. Clothespins can also help keep parts in place.
 The bumpers can be held securely in place or can swing freely. Either way they help to control the marble on its path.
 The broccoli bands can be used for multiple purposes. We tend to use them to hold pipes against the board or use them as trampolines
+
 Here are some other challenges to try after building your first machine:
-• Try to make the marble go uphill
-• Try building multiple pathways. Can they all lead to the same place, or different destinations?
+
+• Try to make the marble go uphill.
+
+• Try building multiple pathways. Can they all lead to the same place, or different destinations?.
+
 • Try using both sides of the board.
+
 • Can you build away rom the board and return to it?
+
 • Think about using sacrificial marbles. Start with one marble that does its job then triggers or releases another, then another.
+
 • Marble elevators are a classic design challenge.
+
 • Use Foam or mesh, or construction paper to build unexpected structures.
+
 • Think about a theme for the board and use materials that are all one color, map a path through your home town, or tell a story.
+
 
 https://youtu.be/KjEIqy4QaAM
 

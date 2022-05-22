@@ -70,11 +70,12 @@ It’s a super simple and fun project for just about everyone - students, coders
   
 ![tiny sorter](https://i.ytimg.com/vi/r5BJ1TcV-WI/hqdefault.jpg)
 ## Disc conveyor machine.
-![disc convey](https://i.ytimg.com/vi/r5BJ1TcV-WI/hqdefault.jpg)
+This machine carries the marble to the starting point by continuously rotating and picking each marble one by one by placing it in slots and dropping it on the starting point.
+![disc convey](https://i.ytimg.com/vi/KjEIqy4QaAM/maxresdefault.jpg)
 ## With robotic conveyor.
 ![robo conveyor](https://user-images.githubusercontent.com/105066710/169683541-ef63c223-85f6-4b0b-9fc4-29fb566387a7.jpeg)
 
-The machine detects the marble and conveys it to the starting point.
+The machine detects the marble at the endpoint and conveys it to the starting point by spinning the threaded rod placed between the support rods and the holder moves up and down.
 
 
 

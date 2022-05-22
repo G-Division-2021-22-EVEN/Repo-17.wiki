@@ -7,24 +7,24 @@ A ramp or inclined plane is an example of one of the six types of simple machine
 
 ![marble https://www.google.com/url?sa=i&url=https%3A%2F%2Frun machine](https://i.pinimg.com/originals/a8/97/6c/a8976c29ed978829352cc397d037f04b.jpg)
 
-## HOW ITS DONE.
+## HOW IT'S DONE.
 
 #### GETTING STARTED
 Your goal is to make the marble travel from the top of the board to the bottom as slowly as possible.
 The cove molding can be placed on the pegs and used as tracks to guide the marble to the destination. Experiment with different angles to get different speeds.
 Tape helps! Once you get a part of your machine working the way you want add a bit of tape to keep the parts secure. Clothespins can also help keep parts in place.
-The bumpers can be held securely in place or can swing freely. Either way they help to control the marble on its path.
+The bumpers can be held securely in place or can swing freely. Either way, they help to control the marble on its path.
 The broccoli bands can be used for multiple purposes. We tend to use them to hold pipes against the board or use them as trampolines
 
 Here are some other challenges to try after building your first machine:
 
 • Try to make the marble go uphill.
 
-• Try building multiple pathways. Can they all lead to the same place, or different destinations?.
+• Try building multiple pathways. Can they all lead to the same place or different destinations?.
 
 • Try using both sides of the board.
 
-• Can you build away rom the board and return to it?
+• Can you build away from the board and return to it?
 
 • Think about using sacrificial marbles. Start with one marble that does its job then triggers or releases another, then another.
 
@@ -32,7 +32,7 @@ Here are some other challenges to try after building your first machine:
 
 • Use Foam or mesh, or construction paper to build unexpected structures.
 
-• Think about a theme for the board and use materials that are all one color, map a path through your home town, or tell a story.
+• Think about a theme for the board and use materials that are all one color, map a path through your hometown, or tell a story.
 
 
 https://youtu.be/KjEIqy4QaAM
@@ -54,10 +54,10 @@ https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D
 # IDEAS FOR MODEL.
 |sl.no|project name|electrical components|mechanical components| working principle identification|
 |-----|------------|---------------------|---------------------|--------------------------------|
-|1|marble run machine with tiny sorter| | |sorts marbles according to there colour|
-|2|marble run machine with disc conveyor|
-|3|marble run machine with robotic conveyor|
-|4|marble run machine with marble detection|
+|1|marble run machine with tiny sorter| | |sorts marbles according to their color |
+|2|marble run machine with disc conveyor|||carries the marble to the top by rotating.|
+|3|marble run machine with robotic conveyor|||carries the marble to the top by detecting the marble that has reached the destination.|
+|4|marble run machine with marble position detection|||detects whether the marble is still running on the ramp or has reached the endpoint.|
 
 ## Information on the ideas.
 
@@ -69,7 +69,8 @@ It’s a little machine that you can easily make with a piece of paper — just 
 It’s a super simple and fun project for just about everyone - students, coders, and non-coders, even if this is your first time using Arduino. Build your Tiny Sorter and get a feeling for what machine learning and physical computing are all about.
   
 ![tiny sorter](https://i.ytimg.com/vi/r5BJ1TcV-WI/hqdefault.jpg)
-
+## Disc conveyor machine.
+![disc convey](https://i.ytimg.com/vi/r5BJ1TcV-WI/hqdefault.jpg)
 ## With robotic conveyor.
 ![robo conveyor](https://user-images.githubusercontent.com/105066710/169683541-ef63c223-85f6-4b0b-9fc4-29fb566387a7.jpeg)
 

@@ -5,7 +5,6 @@ A Marble Machine is a creative ball-run contraption, made from familiar material
 Gravity pulls the marble down the first hill. At the top of the hill, the marble has potential energy (energy that's stored up and ready to be released). As the marble rolls down the hills, the potential energy turns into kinetic energy (energy of motion).
 A ramp or inclined plane is an example of one of the six types of simple machines. A simple machine allows you to use less force to push or pull an object over a greater distance. When using simple machines, we can also look at the potential and kinetic energy of the marble.
 
-![marble https://www.google.com/url?sa=i&url=https%3A%2F%2Frun machine](https://i.pinimg.com/originals/a8/97/6c/a8976c29ed978829352cc397d037f04b.jpg)
 
 ## HOW IT'S DONE.
 
@@ -69,6 +68,9 @@ This machine carries the marble to the starting point by continuously rotating a
 
 The machine detects the marble at the endpoint and conveys it to the starting point by spinning the threaded rod placed between the support rods and the holder moves up and down.
 
+## With marble position detection
+In this model we can add LED lights to indicate that the machine is started, moving and stopped. For example if the machine is on white color will blink, if it starts moving, when it starts moving it shows green light, and when it stops it indicates red light .
+![marble https://www.google.com/url?sa=i&url=https%3A%2F%2Frun machine](https://i.pinimg.com/originals/a8/97/6c/a8976c29ed978829352cc397d037f04b.jpg)
 
 
 
